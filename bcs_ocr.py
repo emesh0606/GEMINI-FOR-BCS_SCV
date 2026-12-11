@@ -229,7 +229,7 @@ class BcsOcrEngine:
             "構造化JSON配列を出力してください。\n\n"
             f"=== BCS.CSV ファイル仕様書 ===\n{spec_text}"
         )
-
+        print("ただいま処理中です...")
         response = self.client.models.generate_content(
             model=self.model,
             contents=contents,
